@@ -1,0 +1,144 @@
+.care-section {
+      background-color: #1D4769; /* mint blue background */
+       /* cover half the screen height */
+      display: flex;
+      align-items: center;
+    }
+    :root {
+      --bs-warning:#1D4769;       /* Dark Pink Hex */
+            
+      --bs-warning-rgb: 29, 71, 105; /* Matching RGB values */
+    }
+    .navbar {
+      background: white;
+    }
+.navcolor{
+      background-color:#1D4769 ;
+    }
+    .name{
+     color:#1D4769 ;
+     }
+    
+
+   body{
+    font-family: 'Playfair Display', serif;
+   }
+    .care-title {
+      font-size: 3rem;
+      font-weight: 400;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .care-text {
+      font-size: 1.1rem;
+      margin: 20px 0;
+      color: #fff;
+      max-width: 500px;
+    }
+    .dropdown-card {
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      background-color: #fff;
+    }
+    .profile-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .profile-label {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: #fff;
+    }
+    .roundo{
+        border-radius: 5px;
+    }
+   .accordion-button::after {
+      background-size: 1.25rem;
+   }
+   .clr{
+    background-color: #1D4769;
+   }
+   .bg-circle {
+      position: absolute;
+      top: -40px;
+      left: -40px;
+      width: 200px;
+      height: 200px;
+      background-color: #c9dfff; /* Light blue tone */
+      border-radius: 50%;
+      z-index: 1; /* behind card */
+    }
+    .featured-card {
+      background-color: #1D4769; /* Deep blue card */
+      color: white;
+      padding: 2.5rem;
+      border-radius: 8px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      z-index: 2; /* on top of circle */
+    }
+    .featured-card h2 {
+      font-size: 2rem;
+      font-weight: 500;
+    }
+    .featured-card p {
+      margin-top: 1rem;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .featured-card a {
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .blog-list .blog-item {
+      display: flex;
+      align-items: start;
+      margin-bottom: 1.5rem;
+    }
+    .blog-item img {
+      width: 100px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-right: 15px;
+    }
+    .blog-item h6 {
+      font-size: 1rem;
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+    .tag {
+      background-color: rgba(0,68,204,0.25);
+      color: #0044cc;
+      font-size: 0.8rem;
+      padding: 4px 8px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-top: 5px;
+    }
+    hr.custom-line {
+      border: none;
+      border-top: 2px solid #e0e0e0;
+      margin: 2rem 0;
+    }
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+    }
+    .badge-insights {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background-color: rgba(0,68,204,0.25);
+      color: #0044cc;
+      font-size: 0.8rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 5px;
+    }
+    .card-title {
+      font-weight: 600;
+    }

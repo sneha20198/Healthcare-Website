@@ -1,0 +1,415 @@
+:root {
+      --bs-warning:#1D4769;       /* Dark Pink Hex */
+            
+      --bs-warning-rgb: 29, 71, 105; /* Matching RGB values */
+    }
+   
+   .card{
+    border:none;
+    border-radius: 15px;
+    overflow: hidden;
+    color:white;
+    position:relative;
+   }
+   .card img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    transition:transform 0.4s ease-in-out;
+   }
+    .card:hover img {
+      transform: scale(1.05);
+    }
+     .name{
+     color:#1D4769 ;
+     }
+    
+    .card-title {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      z-index: 2;
+    }
+  .hero-section {
+     background-image:
+    repeating-linear-gradient(120deg, rgba(255,255,255,0.1) 0px, rgba(255,255,255,0.1) 1px, transparent 1px, transparent 80px),
+    repeating-linear-gradient(60deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 1px, transparent 1px, transparent 100px);
+  background-size: cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+      /* Adjust vertical spacing */
+    }
+    .hero-section h1 {
+      font-size: 2.5rem;
+      font-weight: 400;
+    }
+    .hero-section h1 em {
+      font-style: italic;
+      font-weight: 400;
+    }
+    .hero-section p {
+      font-size: 1.1rem;
+      margin-top: 20px;
+      margin-bottom: 40px;
+      color: #d1d1d1; /* Light grey text for subtext */
+    }
+    .btn-custom-green {
+      background-color: #32d296; 
+      color: black;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+    }
+    .btn-outline-custom {
+      border: 1px solid #32d296;
+      color: #32d296;
+      padding: 12px 24px;
+      font-size: 1rem;
+      background: transparent;
+    }
+    .btn-outline-custom:hover {
+      background-color: #32d296;
+      color: black;
+    }
+
+   .second{
+    width:100%;
+    height:auto;
+    display:block;
+   }
+   .half-height{
+    height:70vh;
+    overflow: hidden;
+   }
+   .layout-section {
+      
+      color: white;
+      padding: 4rem 1rem;
+    }
+    .rounded-image {
+      border-radius: 50% 20%;
+      object-fit: cover;
+      width: 100%;
+      max-width: 100%;
+    }
+    .stat-percent {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #39ffa0;
+    }
+    .stat-text {
+      font-size: 1rem;
+    }
+    #featureCarousel .overlay-card {
+      position: absolute;
+      top: 20%;
+      left: 10%;
+      max-width: 30%;
+      background-color: rgba(50, 100, 200, 0.8);
+      color: white;
+      border-radius: 0.25rem;
+    }
+    #featureCarousel h3 { font-size: 1.75rem; margin-bottom: 1rem; }
+    #featureCarousel p { font-size: 1rem; line-height: 1.5; }
+    #featureCarousel .btn-link { font-weight: bold; color: #fff; }
+   
+    
+    p.lead {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    .section-item {
+      border-top: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 1rem 0;
+    }
+    .section-item:first-child {
+      border-top: none;
+    }
+    .section-item h5 {
+      margin-bottom: 0.3rem;
+      font-weight: 500;
+    }
+    .section-item p {
+      display: block;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    .ekk {
+      border-radius: 8px;
+      width: 100%;
+      height: auto;
+    }
+     footer {
+      background-color: #fff;
+      padding: 40px 0;
+      font-size: 14px;
+    }
+    footer a {
+      color: #000;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .social-icons a {
+      font-size: 18px;
+      margin-right: 10px;
+      color: #1D4769;
+    }
+    .newsletter-input {
+      max-width: 250px;
+    }
+    .copyright {
+      border-top: 1px solid #ddd;
+      margin-top: 30px;
+      padding-top: 20px;
+      font-size: 13px;
+      color: #666;
+    }
+   .third {
+    position: relative;
+    height: 50vh; /* half the screen height */
+    width: 100vw; /* full screen width */
+    background-image: url('assests/20374.jpg');
+    background-size: cover;    /* fully covers container */
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .content {
+    position: absolute;
+     /* push it slightly overlapping below the image */
+    left: 5%;
+    max-width: 40%;
+    
+  }
+
+  h1 {
+    margin: 0;
+  }
+  .stut-card {
+      background-color: #eaf3fc; /* light blue background */
+      padding: 30px;
+      border-radius: 6px;
+      text-align: center;
+      height: 100%;
+    }
+    .stut-card h3 {
+      font-size: 2rem;
+      color: #00806f; /* teal tone */
+      margin-bottom: 10px;
+    }
+    .sources {
+      font-size: 0.9rem;
+      margin-top: 20px;
+    }
+  
+    .info-section {
+      min-height: 100vh; /* Full height section */
+      display: flex;
+      align-items: center;
+    
+    }
+    .info-image {
+      background: url('assests/852.jpg') center center/cover no-repeat;
+      min-height: 400px;
+    }
+    .btn-custom {
+      background-color: #007f66;
+      color: white;
+      padding: 12px 24px;
+      font-weight: 500;
+      border: none;
+      border-radius: 4px;
+    }
+    .btn-custom:hover {
+      background-color: #006652;
+    }
+     .main-heading {
+      font-size: 2.5rem;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .main-heading em {
+      font-style: italic;
+      font-weight: 400;
+    }
+    .subtext {
+      font-size: 1rem;
+      color: #555;
+    }
+    .infi-card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      height: 100%;
+    }
+    .infi-card img {
+      width: 100%;
+      height: auto;
+    }
+    .infi-card .card-body {
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 500;
+    }
+     .navbar {
+      background: white;
+    }
+    .navcolor{
+      background-color:#1D4769 ;
+    }
+    .hero-container {
+      background-color: #1D4769;
+      padding: 40px 20px;
+    }
+
+    /* Hero with gradient and rounded bottom edges */
+     .hero-rounded {
+      background: linear-gradient(135deg, #1D4769, #007acc); 
+      border-radius: 50px; /* fully rounded edges */
+      padding: 80px 20px 80px;
+      color: white;
+      text-align: center;
+      max-width: 1200px;
+      margin: 40px auto; /* center with space around */
+    }
+
+    .hero-rounded h1 {
+      font-weight: 300;
+      font-size: 2.5rem;
+    }
+
+    .hero-rounded h1 span {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-rounded p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 20px auto;
+      color: #e0e0e0;
+    }
+
+    .hero-rounded .btn {
+      margin-top: 20px;
+      padding: 12px 30px;
+      font-size: 1rem;
+      border-radius: 50px;
+      background-color: white;
+      color: #004080;
+      border: none;
+      font-weight: 500;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .hero-rounded .btn:hover {
+      background-color: #f0f0f0;
+      color: #0056b3;
+    }
+
+    /* Logo row inside hero section */
+    .logo-row {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 80px;
+      opacity: 0.6;
+      flex-wrap: wrap;
+    }
+
+    .logo-row img {
+      max-height: 40px;
+    }
+
+    .testimonial-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-card {
+  background: linear-gradient(
+    to right,
+    rgba(29, 71, 105, 0.15) 0%,   /* very soft blue at left edge */
+    #ffffff 20%,                  /* fade fully to white */
+    #ffffff 80%,                  /* keep center fully white */
+    rgba(29, 71, 105, 0.15) 100%  /* very soft blue at right edge */
+  );
+  border-radius: 20px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.testimonial-card img {
+  border-radius: 12px;
+  max-width: 220px;
+  margin-right: 30px;
+  flex-shrink: 0;
+}
+
+.testimonial-card p {
+  font-size: 1.1rem;
+  font-weight: 300;
+  margin: 0;
+  text-align: left;
+  color: #000; /* Keep text visible on gradient edges */
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .testimonial-card img {
+    margin: 0 0 20px 0;
+  }
+  .testimonial-card p {
+    text-align: center;
+  }
+}
+     .hro-section {
+      width: 100%;
+      min-height: 80vh;
+      background: radial-gradient(circle at center, rgba(135, 206, 250, 0.5) 0%, rgba(240, 248, 255, 0.9) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hro-section h1 {
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+    .hero-section h1 i {
+      font-style: italic;
+    }
+    .hro-section p {
+      color: #444;
+      margin-bottom: 30px;
+    }
+    .hro-section .btn-custom {
+      background-color: #008cba;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .hro-section .btn-custom:hover {
+      background-color: #005f7f;
+    }
+
+    
+   
